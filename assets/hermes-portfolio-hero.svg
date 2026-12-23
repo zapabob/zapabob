@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
-  <title id="title">zapabob AI systems engineering portfolio</title>
-  <desc id="desc">Portfolio for secure agent systems, local inference, cross-platform engineering, CUDA research, and scientific machine learning.</desc>
+  <title id="title">Ryo Minegishi (@zapabob) — AI Systems Architect</title>
+  <desc id="desc">Full-stack AI Systems Architect specializing in bare-metal CUDA inference optimization, Win32 OS resource governance, secure autonomous agent harnesses, and cognitive graph memory.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="360" gradientUnits="userSpaceOnUse">
       <stop stop-color="#07111f"/><stop offset=".58" stop-color="#0b1726"/><stop offset="1" stop-color="#211024"/>
@@ -12,21 +12,25 @@
   </defs>
   <rect width="1280" height="360" rx="22" fill="url(#bg)"/>
   <rect width="1280" height="360" rx="22" fill="url(#grid)" opacity=".34"/>
-  <rect x="36" y="34" width="1208" height="292" rx="18" fill="#081321" fill-opacity=".82" stroke="#2b405b" stroke-width="2"/>
+  <rect x="36" y="34" width="1208" height="292" rx="18" fill="#081321" fill-opacity=".86" stroke="#2b405b" stroke-width="2"/>
   <path d="M56 58H1224" stroke="url(#edge)" stroke-width="3"/>
-  <text x="82" y="105" fill="#86edf4" font-family="Segoe UI,Arial,sans-serif" font-size="15" letter-spacing="3">AI SYSTEMS ENGINEERING / OPEN-SOURCE WORK</text>
-  <text x="82" y="171" fill="#f3f7fb" font-family="Segoe UI,Arial,sans-serif" font-size="48" font-weight="700">zapabob</text>
-  <text x="82" y="207" fill="#bdcad8" font-family="Segoe UI,Arial,sans-serif" font-size="21">Secure agent runtimes · local inference · cross-platform systems</text>
-  <text x="82" y="239" fill="#bdcad8" font-family="Segoe UI,Arial,sans-serif" font-size="21">CUDA research · scientific machine learning · spatial tools</text>
+  <text x="82" y="102" fill="#86edf4" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="3">AI SYSTEMS ARCHITECT / BARE-METAL INFERENCE &amp; AGENTIC INFRASTRUCTURE</text>
+  <text x="82" y="166" fill="#f3f7fb" font-family="Segoe UI,Arial,sans-serif" font-size="44" font-weight="700">Ryo Minegishi <tspan fill="#86edf4" font-weight="600">@zapabob</tspan></text>
+  <text x="82" y="204" fill="#c7d4e2" font-family="Segoe UI,Arial,sans-serif" font-size="20">Custom CUDA kernels · Win32 OS memory governance · Spin(8) KV quantization</text>
+  <text x="82" y="236" fill="#aebdcd" font-family="Segoe UI,Arial,sans-serif" font-size="20">Zero-trust agent harnesses · Cognitive graph memory · Spec-driven engineering</text>
   <g font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.1">
-    <rect x="82" y="267" width="152" height="34" rx="8" fill="#102534" stroke="#27d9f2"/><text x="103" y="289" fill="#a2f4f6">HERMES AGENT</text>
-    <rect x="248" y="267" width="102" height="34" rx="8" fill="#102a25" stroke="#50e0ac"/><text x="273" y="289" fill="#b5f3d9">STRATA</text>
-    <rect x="364" y="267" width="102" height="34" rx="8" fill="#241526" stroke="#e879d5"/><text x="390" y="289" fill="#f2c5e9">CUDA</text>
-    <rect x="480" y="267" width="156" height="34" rx="8" fill="#1c2030" stroke="#e5bb72"/><text x="501" y="289" fill="#f2dfb6">SCIENTIFIC ML</text>
+    <rect x="82" y="266" width="150" height="34" rx="8" fill="#102534" stroke="#27d9f2"/><text x="102" y="288" fill="#a2f4f6">HERMES AGENT</text>
+    <rect x="246" y="266" width="104" height="34" rx="8" fill="#102a25" stroke="#50e0ac"/><text x="272" y="288" fill="#b5f3d9">STRATA</text>
+    <rect x="364" y="266" width="138" height="34" rx="8" fill="#241526" stroke="#e879d5"/><text x="383" y="288" fill="#f2c5e9">CUDA / C++20</text>
+    <rect x="516" y="266" width="166" height="34" rx="8" fill="#181c30" stroke="#a892df"/><text x="537" y="288" fill="#d8cdf7">HAKUA-MEMORY</text>
+    <rect x="696" y="266" width="132" height="34" rx="8" fill="#1c2030" stroke="#e5bb72"/><text x="716" y="288" fill="#f2dfb6">LEAN 4 / COQ</text>
   </g>
-  <text x="902" y="117" fill="#90a6ba" font-family="Segoe UI,Arial,sans-serif" font-size="13" letter-spacing="2">PROVENANCE SNAPSHOT</text>
-  <text x="902" y="157" fill="#f3f7fb" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="700">Authorship stays visible</text>
-  <text x="902" y="190" fill="#aebdcd" font-family="Segoe UI,Arial,sans-serif" font-size="16">Co-authors, maintainers, salvage</text>
-  <text x="902" y="215" fill="#aebdcd" font-family="Segoe UI,Arial,sans-serif" font-size="16">and PR outcomes are credited separately.</text>
-  <text x="902" y="280" fill="#71869c" font-family="Segoe UI,Arial,sans-serif" font-size="13">PUBLIC GITHUB EVIDENCE · 2026-11-01 JST</text>
+  <rect x="874" y="84" width="334" height="218" rx="14" fill="#0d1a2a" stroke="#2c4460" stroke-width="1.5"/>
+  <text x="898" y="116" fill="#86edf4" font-family="Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="2">VERTICAL INTEGRATION</text>
+  <text x="898" y="150" fill="#f3f7fb" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700">Theory to Silicon</text>
+  <text x="898" y="182" fill="#b7c6d6" font-family="Segoe UI,Arial,sans-serif" font-size="14">• Register-spill-free CUDA kernels</text>
+  <text x="898" y="206" fill="#b7c6d6" font-family="Segoe UI,Arial,sans-serif" font-size="14">• 16GB VRAM / 32GB RAM clamping</text>
+  <text x="898" y="230" fill="#b7c6d6" font-family="Segoe UI,Arial,sans-serif" font-size="14">• Zero-trust subprocess isolation</text>
+  <text x="898" y="254" fill="#b7c6d6" font-family="Segoe UI,Arial,sans-serif" font-size="14">• Fail-closed DESIGN.md / AGENTS.md</text>
+  <text x="898" y="284" fill="#738aa1" font-family="Segoe UI,Arial,sans-serif" font-size="12">OPEN-SOURCE EVIDENCE · 2026-12 JST</text>
 </svg>

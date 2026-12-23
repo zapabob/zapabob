@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="460" viewBox="0 0 1280 460" role="img" aria-labelledby="title desc">
+  <title id="title">Vertical AI Systems Architecture Stack</title>
+  <desc id="desc">Four-layer architecture stack from L1 Bare-Metal CUDA Kernels and Mathematical Modeling through L2 OS Resource Governance and L3 Model Alignment to L4 Autonomous Agent Harnesses and Cognitive Memory.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="460" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#07111f"/><stop offset="1" stop-color="#17101f"/>
+    </linearGradient>
+    <linearGradient id="rule" x1="48" y1="0" x2="1232" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#27d9f2"/><stop offset=".5" stop-color="#50e0ac"/><stop offset="1" stop-color="#e879d5"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#1d2d42" stroke-width="1"/></pattern>
+  </defs>
+  <rect width="1280" height="460" rx="22" fill="url(#bg)"/>
+  <rect width="1280" height="460" rx="22" fill="url(#grid)" opacity=".28"/>
+  <rect x="28" y="24" width="1224" height="412" rx="18" fill="#091421" fill-opacity=".9" stroke="#273a52" stroke-width="2"/>
+  <path d="M48 44H1232" stroke="url(#rule)" stroke-width="3"/>
+  <text x="58" y="78" fill="#8debf3" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="3">VERTICAL ARCHITECTURE STACK / FULL-STACK AI SYSTEMS</text>
+
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <rect x="58" y="96" width="1164" height="72" rx="12" fill="#102332" stroke="#27d9f2" stroke-width="1.5"/>
+    <rect x="74" y="112" width="54" height="40" rx="8" fill="#17384d"/><text x="90" y="138" fill="#8ef3fc" font-size="18" font-weight="700">L4</text>
+    <text x="148" y="126" fill="#f3f7fb" font-size="18" font-weight="700">Autonomous Agent Harnesses &amp; Cognitive Memory</text>
+    <text x="148" y="151" fill="#a8c7d8" font-size="14">Zero-trust subprocess credential isolation · GHSA vulnerability auditing · Semantic graph memory (Obsidian sync + Three.js 3D)</text>
+
+    <rect x="58" y="180" width="1164" height="72" rx="12" fill="#112622" stroke="#50e0ac" stroke-width="1.5"/>
+    <rect x="74" y="196" width="54" height="40" rx="8" fill="#183d34"/><text x="90" y="222" fill="#a7f7d8" font-size="18" font-weight="700">L3</text>
+    <text x="148" y="210" fill="#f3f7fb" font-size="18" font-weight="700">Model Alignment, Quantization &amp; Evaluation Pipelines</text>
+    <text x="148" y="235" fill="#b0d9c9" font-size="14">Thinking-internal LLM training (SFT / GRPO / imatrix GGUF) · Automated A/B/C benchmarking (GSM8K, MATH, ARC-C, MMLU, ELYZA)</text>
+
+    <rect x="58" y="264" width="1164" height="72" rx="12" fill="#19192b" stroke="#a892df" stroke-width="1.5"/>
+    <rect x="74" y="280" width="54" height="40" rx="8" fill="#292547"/><text x="90" y="306" fill="#d8cdf7" font-size="18" font-weight="700">L2</text>
+    <text x="148" y="294" fill="#f3f7fb" font-size="18" font-weight="700">OS &amp; Hardware Resource Governance</text>
+    <text x="148" y="319" fill="#c3bce0" font-size="14">Deterministic OOM prevention via Win32 Job Objects &amp; SetProcessWorkingSetSizeEx · Automated preflight harnesses (16GB VRAM / 32GB RAM)</text>
+
+    <rect x="58" y="348" width="1164" height="72" rx="12" fill="#231526" stroke="#e879d5" stroke-width="1.5"/>
+    <rect x="74" y="364" width="54" height="40" rx="8" fill="#3c1f40"/><text x="90" y="390" fill="#f7c6ee" font-size="18" font-weight="700">L1</text>
+    <text x="148" y="378" fill="#f3f7fb" font-size="18" font-weight="700">Bare-Metal CUDA Kernels &amp; Mathematical Modeling</text>
+    <text x="148" y="403" fill="#deb8d8" font-size="14">Register-spill elimination via C++20 template specialization (UNGROUPED=true) · Spin(8), Gated DeltaNet (GDN), &amp; Lean 4 / Coq certificates</text>
+  </g>
+</svg>

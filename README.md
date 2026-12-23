@@ -2,10 +2,10 @@
   <img src="./assets/hermes-portfolio-hero.svg" alt="zapabob — AI systems engineering and open-source contribution portfolio" width="100%" />
 </div>
 
-<h1 align="center">zapabob — AI Systems Engineer</h1>
+<h1 align="center">Ryo Minegishi (@zapabob) — AI Systems Architect</h1>
 
 <p align="center">
-  Secure agent systems, local inference, cross-platform engineering, CUDA research, and scientific machine learning.
+  <strong>Bare-Metal Inference Optimization · Secure Agentic Infrastructure · Cognitive Memory · Scientific ML</strong>
 </p>
 
 <p align="center">
@@ -19,6 +19,16 @@
     <img src="https://img.shields.io/badge/Sponsor-Open_Source-EC4899?style=for-the-badge&logo=githubsponsors" alt="Sponsor zapabob" />
   </a>
 </p>
+
+## Vertical Architecture Stack
+
+> **Bridging mathematical modeling (Spin(8), Gated DeltaNet, Non-Commutative Geometry) with bare-metal CUDA efficiency, deterministic OS resource bounds, and fail-closed agentic execution.**
+
+I architect and optimize AI systems across the full vertical stack—from **custom CUDA kernels and Win32/OS-level memory governance** to **zero-trust autonomous agent harnesses and semantic-graph memory**. My engineering workflow centers on deterministic verification, subprocess credential isolation, and specification-driven development (`DESIGN.md` / `AGENTS.md`).
+
+<div align="center">
+  <img src="./assets/vertical-architecture-stack.svg" alt="Vertical AI Systems Architecture Stack from L1 Bare-Metal CUDA Kernels to L4 Autonomous Agent Harnesses" width="100%" />
+</div>
 
 ## Open-source contribution evidence
 
@@ -58,35 +68,70 @@ One upstream change has maintainer-preserved credit: [PR #3954](https://github.c
 
 | Area | Examples |
 | --- | --- |
-| Agent security and data boundaries | SSRF redirect checks, credential-path filtering, provider URL validation, archive extraction limits |
-| Runtime reliability | Tool-call preservation, provider errors, session state, compression limits and recovery |
-| Desktop and cross-platform work | Windows update recovery, model selection, standard-pipe handling, file sync and local-provider behavior |
-| Strata inference workflow | Model-setting validation, small-context GGUF loading, host lifecycle and local inference timeout controls |
+| Bare-metal CUDA & inference kernels | Template-specialized register-spill elimination (`UNGROUPED=true`), Spin(8) & GDN updates, orthogonal KV-cache quantization |
+| OS & hardware resource governance | Win32 Job Objects & `SetProcessWorkingSetSizeEx` hard limits (`win32_memory_guard.hpp`), automated preflight harnesses for 16GB VRAM / 32GB RAM |
+| Agent security and data boundaries | Zero-trust subprocess credential isolation, GHSA/responsible vulnerability disclosure, SSRF redirect checks, credential-path filtering, archive extraction limits |
+| Runtime reliability & cognitive memory | Tool-call preservation, compression budget recovery, semantic-graph long-term memory with Obsidian sync and 3D visualization |
+| Desktop and cross-platform work | Windows-native agent workstation harness, Windows update recovery, standard-pipe handling, local-provider lifecycle control |
 
 ## Selected projects
 
 | Project | Focus | Why it matters |
 | --- | --- | --- |
-| [Strata](https://github.com/zapabob/Strata) | Upstream fork development for local inference workflows | A 208-commit fork delta with separate co-author and upstream-PR evidence |
-| [hermes-agent](https://github.com/zapabob/hermes-agent) | Agent runtime, plugins, tools, desktop and local AI workflows | Ongoing implementation, salvage and upstream contribution work |
+| [Strata](https://github.com/zapabob/Strata) | Upstream fork & bare-metal CUDA / Win32 optimization for local inference | 208+ commit fork delta with register-spill elimination, Spin(8) KV quantization, and deterministic 16GB VRAM / 32GB RAM memory clamping |
+| [hermes-agent-windows](https://github.com/zapabob/hermes-agent-windows) | Windows-native autonomous agent workstation harness | Zero-trust subprocess credential isolation, Git CRUD tooling, and fail-closed process-tree control |
+| [hermes-agent](https://github.com/zapabob/hermes-agent) | Agent runtime, plugins, tools, desktop and local AI workflows | Ongoing implementation, salvage lineage, security auditing, and upstream contribution work |
+| [hakua-memory](https://github.com/zapabob/hakua-memory) | Cognitive long-term memory engine for local AI agents | Semantic graph storage, bi-directional Obsidian reflection sync, and Three.js 3D knowledge visualization |
 | [Turboquant-CUDA](https://github.com/zapabob/Turboquant-CUDA) | KV-cache quantisation and CUDA measurement | Reproducible LLM systems analysis and model-efficiency experiments |
 | [multi-target-pIC50-predictor](https://github.com/zapabob/multi-target-pIC50-predictor) | Transformer-based drug-discovery modelling | Scientific ML with molecular descriptors, receptor targets and Optuna |
 | [elastic-looped-transformer](https://github.com/zapabob/elastic-looped-transformer) | Experimental Transformer research | Architecture implementation, self-distillation and GRPO experiments |
 | [jaxa-earth-vrchat-terrain](https://github.com/zapabob/jaxa-earth-vrchat-terrain) | Earth-observation to VR pipeline | Data engineering across JAXA inputs, Blender, Unity and VRChat |
 | [liltoon-pcss-extension](https://github.com/zapabob/liltoon-pcss-extension) | Unity shader tooling | Production-minded C# and Unity extension development |
 
+## Engineering Standards & Workflow
+
+* **Spec-Driven Development:** Repositories are anchored by root-level `DESIGN.md` (architectural invariants) and `AGENTS.md` (deterministic SOPs for human/AI collaboration), ensuring asynchronous clarity and reproducible execution.
+* **Fail-Closed Verification:** Systems are built with explicit memory guards, preflight audits, and security boundaries that halt deterministically on invariant violations.
+
 ## Engineering stack
 
 ```text
-AI / ML        Python · PyTorch · Transformers · RDKit · Optuna
-Agent systems  Hermes Agent · Tool execution · Plugins · MCP · Local-first AI
-Frontend       TypeScript · React · Electron · WebUI · TUI
-Systems        Rust · CUDA · Docker · Windows · Linux
-Spatial        C# · Unity · Blender · VRChat
+Systems & GPU  CUDA · C++20 · Rust · Win32 API · Docker · Windows · Linux
+AI / ML        Python · PyTorch · Transformers · llama.cpp · RDKit · Optuna
+Agent Systems  Hermes Agent · Subprocess Isolation · MCP · Cognitive Graph Memory
+Frontend       TypeScript · React · Electron · Three.js · WebUI · TUI
+Formal & 3D    Lean 4 · Coq · C# · Unity · Blender · VRChat
 ```
 
-## Contact
+<details>
+<summary><b>🇯🇵 日本語プロフィール / Japanese Executive Summary（クリックで展開）</b></summary>
+<br>
 
+### 峯岸 亮 (Ryo Minegishi / `@zapabob`)
+**AIシステムアーキテクト / 推論基盤・自律エージェント基盤エンジニア**
+
+数理モデル（Spin(8)、Gated DeltaNet、非可換幾何学等）の理論実装から、カスタムCUDAカーネルによるベアメタル推論最適化、OSレベルのメモリ制御、そしてエンタープライズ水準のセキュリティを備えた自律型AIエージェント基盤までを垂直統合で設計・実装しています。
+
+#### 主な技術実績・コントリビューション
+1. **推論基盤「Strata」におけるCUDA最適化とOSリソース制御**
+   * テンプレート特殊化（`UNGROUPED=true`）による Spin(8) / GDN カーネルのレジスタスピル解消および Spin(8) 直交KVキャッシュ量子化の実装。
+   * 16GB VRAM / 32GB システムRAM環境でOOM（メモリ枯渇）を物理的に防ぐ、Win32 API (`SetProcessWorkingSetSizeEx`) と Job Object によるハードリミット制御（`win32_memory_guard.hpp`）および自動プリフライト検証基盤を構築。
+2. **自律型AIエージェント「Hermes-Agent」のセキュリティ監査・Windowsネイティブ移植**
+   * サブプロセス起動時のクレデンシャル漏洩リスク等の脆弱性を特定し、Responsible Disclosure（GHSA相当・企業向け脆弱性報告）を実施。
+   * 環境変数サニタイズとプロセスツリー管理を徹底した `hermes-agent-windows` を独自設計。
+3. **認知型長期記憶「hakua-memory」＆独自LLM開発**
+   * セマンティックグラフ記憶、Obsidian双方向同期、自律的自己省察ループ、Three.jsによる3D知識グラフ可視化を統合した長期記憶基盤を開発。
+   * 独自LLM（AEGISシリーズ等）の学習・量子化、および主要ベンチマーク（GSM8K, MATH, ARC-C, MMLU, ELYZA等）での定量評価パイプラインを構築。
+
+#### 開発スタイル・学術背景
+* **仕様駆動開発（Spec-Driven）：** 全プロジェクトに `DESIGN.md` と `AGENTS.md` を配置し、非同期・テキストベースで再現性と堅牢性の高い開発を遂行。
+* **学術背景：** 東京理科大学 理学部第二部化学科 / 放送大学 教養学部 心理と教育コース。化学・数理物理のモデリング力と認知心理学の知見をAIアーキテクチャ設計に統合しています。
+
+</details>
+
+## Contact & Availability
+
+- **Open to:** AI Systems Architect, Inference Optimization Engineer, Agentic Infrastructure / Security Roles (Full-Remote / Contract / Full-Time)
 - GitHub: [@zapabob](https://github.com/zapabob)
 - X: [@zapabob_ouj](https://x.com/zapabob_ouj)
 - Sponsorship: [GitHub Sponsors](https://github.com/sponsors/zapabob)
